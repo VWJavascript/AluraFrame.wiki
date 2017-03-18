@@ -6,7 +6,7 @@
 * [Encapsulamento](cap02_encapsulamento)
 * [A sintaxe get](cap02_a_sintaxe_get)
 * [Objetos imutaveis](cap02_objetos_imutaveis)
-* [A instância é imutavel mesmo](cap02_a_instancia_e_imutavel)
+* [A instância é imutavel mesmo?](cap02_a_instancia_e_imutavel)
 * [Programação defensiva](cap02_programacao_defensiva)
 * [Substituindo var por let](cap02_substituindo_var_por_let)
 * [Resumindo](cap02_resumindo)
