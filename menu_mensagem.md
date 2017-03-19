@@ -1,4 +1,4 @@
-# Cap06 - Generalizando a solução da nossa View
+# Cap06: Generalizando a solução da nossa View
 
 * [Classe mensagem](cap06_classe_mensagem)
 * [Criando a classe mensagem view](cap06_criando_a_classe_mensagem_view)
