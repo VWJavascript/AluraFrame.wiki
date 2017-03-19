@@ -1,4 +1,4 @@
-# Cap2 - Especificando uma negociação
+# Cap2 - Especificando uma negociação, models
 
 * [O que é um modelo](cap02_o_que_e_um_modelo)
 * [A classe negociacao](cap02_a_classe_negociacao)
