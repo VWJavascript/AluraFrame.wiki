@@ -1,4 +1,4 @@
-# Cap05 - Temos o modelo, mas e a view?
+# Cap05: Temos o modelo, mas e a view? - Views
 
 * [Classes que representam nossas views](cap05_classes_que_representam_nossas_views)
 * [Construindo um template dinâmico](cap05_construindo_um_template_dinamico)
